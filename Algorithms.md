@@ -14,3 +14,7 @@ In PGSlib.h if the number tested is less than 2^SHORT_BS_CUTOFF_EXP, we run an a
 
 ## Large Primes
 For primes larger than the other two methods, we binary search the largest Array of primes for our prime, and if it is in there, we know it's prime. Has O(PRIMETEST_EXP) upper bounds.
+
+# Search
+## General Search
+We are looping up to C for each coefficient, maxing out at M x values, and we must have an upper bound for our sieve at C(M^2 + M + 1), the search has complexity O(log(c)C^3+log(M)). 
