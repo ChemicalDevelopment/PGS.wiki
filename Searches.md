@@ -7,6 +7,6 @@ This page shows you what we've found using PGS! Including max bounds, etc.
 ## Longest run
 |      | Linear | Quadratic |
 | --- | --- | --- |
-| 100 | | |
-| 1000 | | |
-| 10000 | | |
+| 100 | | 40 |
+| 1000 | | 40 |
+| 10000 | | TBD |
