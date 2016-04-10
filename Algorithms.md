@@ -17,4 +17,4 @@ For primes larger than the other two methods, we binary search the largest Array
 
 # Search
 ## General Search
-We are looping up to C for each coefficient, maxing out at M x values, and we must have an upper bound for our sieve at C(M^2 + M + 1), the search has complexity O(log(c)C^3+log(M)). 
+We are looping up to C for each coefficient, maxing out at M x values, and we must have an upper bound for our sieve at C(M^2 + M + 1), the search has complexity O(log(C)C^3+log(M)). 
