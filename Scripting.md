@@ -1,4 +1,4 @@
-## Scripting
+# Scripting
 This is a basic guide to the scripts (https://github.com/ChemicalDevelopment/PGS/tree/master/scripts), and how to use them to do your own workloads.
 
 ## Custom Workloads
@@ -46,3 +46,9 @@ The first 6 params have to do with where do I start
 
 And you supply two arguments, the workload and clspecs. We'll go over clspecs in the next section.
 
+## Custom clspecs
+By default, an empty text file (not a null one!) will work for clspecs. It, if supplied with no arguments, looks for the best (in it's opinion) specs to use.
+It's a number of flags from: http://nativelibs4java.sourceforge.net/javacl/api/1.0.0-RC4/com/nativelibs4java/opencl/CLPlatform.DeviceFeature.html
+Type them in (case sensitive!) and it will try to find one that meets all the criteria
+
+By doing this, you can request a CPU, GPU, or other specs to use
