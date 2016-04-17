@@ -19,4 +19,4 @@ This table shows the maximum run (starting at x = zero) for which a polynomial w
 | 2^7 | 49 | x^2 - 17x + 113 |
 | 2^8 | 55 | x^2 - 29x + 251 |
 | 2^9 | 62 | x^2 - 43x + 503 |
-| 2^10 | TBD | --- |
+| 2^10 | 71 | x^2 - 61x + 971 |
