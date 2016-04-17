@@ -1,5 +1,9 @@
+# DISCLAIMER
+Bash scripting with workloads is now obsolete. You should now start using PGSGUI project / jar to use custom workloads and clspecs. See the wiki on PGSGUI for that. Everything on this page should work, but no new features will be added.
+
+
 # Scripting
-This is a basic guide to the scripts (https://github.com/ChemicalDevelopment/PGS/tree/master/scripts), and how to use them to do your own workloads.
+This is a basic guide to scripting bash workloads.
 
 ## Custom Workloads
 By default, I give you a custom workload file:
