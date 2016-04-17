@@ -30,9 +30,6 @@ You can see what's going on here, but here is the workloads file:
 200 #How long do we go
 40 #Notable prime
 40 #Notable distinct primes
-10 #work_a
-10 #work_b
-10 #work_c
 QUADRATIC #Kernel enums start here
 ABS #Absolute value
 CONSECUTIVE #Care about consecutive
@@ -48,7 +45,7 @@ I haven't added support for all the optimized kernels yet, so these don't do any
 The first 6 params have to do with where do I start
 (start the process at -100x^2 + bx + c and go for 200 more, that is to 100x^2 + bx + c)
 
-And you supply two arguments, the workload and clspecs. We'll go over clspecs in the next section.
+And you supply two arguments, and clspecs. We'll go over clspecs in the next section.
 
 ## Custom clspecs
 By default, an empty text file (not a null one!) will work for clspecs. It, if supplied with no arguments, looks for the best (in it's opinion) specs to use.
