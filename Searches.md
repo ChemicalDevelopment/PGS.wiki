@@ -10,7 +10,6 @@ This table shows the maximum run (starting at x = zero) for which a polynomial w
 
 | MaxAbs | Runs |Quadratic |
 | --- | --- | --- |
-| 2^1 | 3 | 2x^2 - 2x - 2 |
 | 2^2 | 5 | 2x^2 - 4x - 3 |
 | 2^3 | 9 | 2x^2 - 8x - 5 |
 | 2^4 | 13 | 10x^2 + 13 |
