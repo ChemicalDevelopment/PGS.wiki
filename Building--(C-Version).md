@@ -5,7 +5,7 @@ This page is for building the `C` version of the repo. For the full Java Portion
 git clone https://github.com/ChemicalDevelopment/PGS.git
 cd PGS/C
 make
-cd exec_files
+cd run
 chmod +x brute_1000.sh
 ./brute_1000.sh
 ```
