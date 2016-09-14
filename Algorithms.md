@@ -1,12 +1,13 @@
 # Notes
-Big-O notation is assuming the actual number inputted, **not** the bit-length.
+Big-O notation with n is the number, while N is the number of bits, so N ~ log(n)
 
 # Prime verification
 
 ## Sieve Function
-Instead of testing primality for every single evaluation (which would be costly!) We generate a list of whether the index is prime, and then check the nth in the array to see if it is prime. Much faster, but has a lot of overhead. Has O(NloglogN)
-
+We store a binary file (should be about 250MB) in the same folder, named `primes.dat`. If you mess with this, the output will be wrong, and you will receive and email documenting the mistakes.
+We use a very simple bitset using uint_32's, and the `i % 32`th bit of `bitset[i / 32]` tells whether or not i is prime. This is stored in little endian order in the bits in primes.dat.
+The sieve of Eratosthenes is O(nloglogn) . Memory is O(n)
 
 # Search
 ## Quadratics
-Looking for all coefficients >= -c and < c takes complexity O(S(C(M^2 + M + 1) + C^3)) where S is our sieve complexity, and M is the maximum x input we are to evaluate at, so a general search has O(CM^2loglogCM^2 + C^3)
+Doing a search through ranges a, b, and c takes O(abc) assuming random access model.
