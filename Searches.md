@@ -1,4 +1,4 @@
-# Results
+## Results
 
 You can view all of our results at:
 
