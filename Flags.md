@@ -15,11 +15,12 @@ On windows, use
 `-p $file` sets the prefs file to `$file`. Default is `my.prefs`
 
 
-`--offline` sets it to offline mode, where you do not connect to server, and try to run all files in      `./workloads/` which end with `.workload` which run in parallel using the amount of threads you specify in `my.prefs` 
+`--offline` sets it to offline mode, where you do not connect to server, and try to run all files in      `./workloads/` which end with `.workload` which run in parallel using the amount of threads you specify in `my.prefs` All results are stored in `./output/finds.txt`
 
 
 `--download $num` downloads `$num` workloads from the server, but does not execute them. Instead, it saves it in a workloads file located at `./workloads/{{workload_name}}.workload`. When you run using `--offline`, it will find all of these.
 
+`--submit` Submits `./output/finds.txt` to the server. Useful for machines that are offline, you can download workloads, run them, and submit them.
 
 `-remove` removes workloads from `./workloads/` once they have been finished.
 
