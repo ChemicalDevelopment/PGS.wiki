@@ -4,11 +4,11 @@ To use these flags, string them on to your command.
 
 On Mac/Linux, use
 
-`./PGS -f something -fa somethingelse`
+`./run.sh -f something -fa somethingelse`
 
 On windows, use
 
-`./PGS.exe -f something -fa somethingelse`
+`./run.bat -f something -fa somethingelse`
 
 ## Flags
 
@@ -26,6 +26,6 @@ On windows, use
 
 To download 10 workloads, then run them:
 
-`./PGS --download 10`
+`./run.sh --download 10`
 
-`./PGS --offline`
+`./run.sh --offline`
